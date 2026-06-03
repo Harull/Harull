@@ -26,7 +26,7 @@ be earing about. A game that evokes deep feelings for players! (And it's not for
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-black?style=for-the-badge)](https://harull.github.io/Portfolio)
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-white?style=for-the-badge)](https://www.linkedin.com/in/loic-giacosa/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-white?style=for-the-badge)](https://www.linkedin.com/in/giacosa-loic/)
 
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-red?style=for-the-badge)](https://www.instagram.com/loix_g/)
 
