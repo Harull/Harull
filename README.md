@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello there 🐻
 
-<!--
-**Harull/Harull** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me 📍👦🏽
 
-Here are some ideas to get you started:
+Hi, I'm Loïc GIACOSA, a french Gameplay Programmer passionate about creating engaging and responsive gameplay experiences.
+You know what ? I eat a lot, I looooove eating... I'm a food enjoyer. 
+Huh, aside from eating, I have goal in life, I would love to participate in a making of a game that everyone will
+be earing about. A game that evokes deep feelings for players! (And it's not for the fame / money, it's so I can feel accomplished 🫠)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages & Technologies (from more to less experienced)
+
+| Language & Technologies | Usage                                                                      |
+| ----------------------- | -------------------------------------------------------------------------------------|
+| Unreal Engine           | Blueprint/C++ 3D games, Multiplayer                                                  |
+| Unity                   | C# games (3D)                                                                        |
+| C++                     | Console games, Unreal Engine                                                         |
+| C#                      | Console games, utilities, libraries                                                  |
+| SFML                    | 2D games                                                                             |
+| Python                  | Discord bot, Tools (Desktop App / Unreal Engine / Maya), 2D games (PyGame & Tkinter) |
+| WPF                     | Desktop applications                                                                 |
+| XAML                    | UI layout & styling for WPF                                                          |
+
+
+
+## Links 🔗
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-black)](https://harull.github.io/Portfolio)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-white)](https://www.linkedin.com/in/loic-giacosa/)
+
+[![ItchIO](https://img.shields.io/badge/Instagram-red)](https://www.instagram.com/loix_g/)
+
+
